@@ -173,9 +173,8 @@ $ access --level
 + PROTOCOL: Open to learning and knowledge exchange
 ```
 
-**📧 SECURE CHANNEL:** cabrera.cpaul@gmail.com  
+**📧 SECURE CHANNEL:** cabrera.cpaul@proton.me  
 **🔗 NETWORK:** [linkedin.com/in/mightbeian](https://www.linkedin.com/in/mightbeian/)  
-**📱 DIRECT LINE:** +63 947 603 9426
 
 ---
 
